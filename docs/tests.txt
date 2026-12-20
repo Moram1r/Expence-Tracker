@@ -1,0 +1,18 @@
+Running 12 tests using 1 worker
+
+(node:239) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/tracker.spec.ts:16:1 › Форма и история (1.0s)
+  ✓   2 tests/tracker.spec.ts:24:1 › Обязательные поля (518ms)
+  ✓   3 tests/tracker.spec.ts:30:46 › Сумма 0 (1.3s)
+  ✓   4 tests/tracker.spec.ts:30:46 › Сумма -1 (1.3s)
+  ✓   5 tests/tracker.spec.ts:30:46 › Сумма 1,234 (1.3s)
+  ✓   6 tests/tracker.spec.ts:30:46 › Сумма abc (1.2s)
+  ✓   7 tests/tracker.spec.ts:37:1 › Загрузка и пустой ответ (492ms)
+  ✓   8 tests/tracker.spec.ts:49:1 › Ошибка чтения и повтор (426ms)
+  ✓   9 tests/tracker.spec.ts:57:1 › Ошибка сохранения и повтор (1.4s)
+  ✓  10 tests/tracker.spec.ts:67:40 › Повтор Enter (1.0s)
+  ✓  11 tests/tracker.spec.ts:67:40 › Повтор click (1.3s)
+  ✓  12 tests/tracker.spec.ts:84:1 › Добавление и пересчёт (1.2s)
+
+  12 passed (14.5s)

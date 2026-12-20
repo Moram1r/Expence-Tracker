@@ -1,0 +1,33 @@
+Running 1 test using 1 worker
+
+(node:69) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/tracker.spec.ts:49:1 › Ошибка чтения и повтор (5.3s)
+
+
+  1) tests/tracker.spec.ts:49:1 › Ошибка чтения и повтор ───────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Не удалось загрузить расходы')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Не удалось загрузить расходы') with timeout 5000ms
+      - waiting for getByText('Не удалось загрузить расходы')
+
+
+      50 |   await p.route('**/expenses',r=>r.fulfill({status:500}),{times:1})
+      51 |   await p.goto('/')
+    > 52 |   await expect(p.getByText('Не удалось загрузить расходы')).toBeVisible()
+         |                                                             ^
+      53 |   await shot(p,'error')
+      54 |   await p.getByText('Повторить').click()
+      55 |   await expect(p.getByText('Такси')).toBeVisible()
+        at /workspace/scratch/4bf34e842690/Expense-tracker/tests/tracker.spec.ts:52:61
+
+    Error Context: test-results/tests-tracker-Ошибка-чтения-и-повтор/error-context.md
+
+  1 failed

@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","lib":["ESNext","DOM"],"module":"ESNext","moduleResolution":"Bundler","jsx":"react-jsx","strict":true,"skipLibCheck":true,"paths":{"@/*":["./*"]}},"include":["main.tsx","components","lib","tests","*.config.ts"]}
